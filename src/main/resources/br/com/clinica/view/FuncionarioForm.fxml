@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox spacing="15.0" style="-fx-padding: 20; -fx-background-color: white; -fx-min-width: 450;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.com.clinica.controller.FuncionarioFormController">
+
+    <Label text="Dados do Funcionário">
+        <font>
+            <Font name="Segoe UI Bold" size="18.0" />
+        </font>
+    </Label>
+
+    <GridPane hgap="10" vgap="10">
+        <Label text="Código (CODF):" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+        <TextField fx:id="txtCodf" promptText="Cód. Único" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+        <Label text="Nome:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+        <TextField fx:id="txtNome" promptText="Nome completo" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+        <Label text="Idade:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+        <TextField fx:id="txtIdade" promptText="Anos" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+        <Label text="RG:" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+        <TextField fx:id="txtRG" promptText="Somente números" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+        <Label text="Salário (R$):" GridPane.columnIndex="0" GridPane.rowIndex="4" />
+        <TextField fx:id="txtSalario" promptText="Ex: 2500.00" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+
+        <Label text="Departamento:" GridPane.columnIndex="0" GridPane.rowIndex="5" />
+        <TextField fx:id="txtDepartamento" promptText="Setor de atuação" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+
+        <Label text="Tempo Serviço:" GridPane.columnIndex="0" GridPane.rowIndex="6" />
+        <TextField fx:id="txtTempo" promptText="Em anos" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+    </GridPane>
+
+    <HBox alignment="CENTER_RIGHT" spacing="10.0">
+        <Button onAction="#handleCancelar" text="Cancelar" />
+        <Button onAction="#handleSalvar" style="-fx-background-color: #007bff; -fx-text-fill: white;" text="Salvar" />
+    </HBox>
+</VBox>

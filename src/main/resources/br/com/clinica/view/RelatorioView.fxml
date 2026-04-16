@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.com.clinica.controller.RelatorioController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Painel de Relatórios" style="-fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label text="Tipo de Relatório:" style="-fx-font-weight: bold;"/>
+        <ComboBox fx:id="cbTipoRelatorio" prefWidth="450" style="-fx-background-radius: 5;"/>
+    </HBox>
+
+    <HBox fx:id="boxFiltros" spacing="10" alignment="CENTER_LEFT">
+        <ComboBox fx:id="cbDepartamento" promptText="Departamento" managed="false" visible="false" style="-fx-background-radius: 5;"/>
+        <TextField fx:id="txtCodPaciente" promptText="Cód. Paciente" managed="false" visible="false" style="-fx-background-radius: 5;"/>
+        <DatePicker fx:id="dpData" promptText="Selecionar Data" managed="false" visible="false" style="-fx-background-radius: 5;"/>
+
+        <Button fx:id="btnGerar" text="Consultar Dados" onAction="#gerarRelatorio"
+                style="-fx-background-color: #2196F3;
+                       -fx-text-fill: white;
+                       -fx-font-weight: bold;
+                       -fx-background-radius: 8;
+                       -fx-padding: 8 20;
+                       -fx-cursor: hand;
+                       -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 2);"/>
+    </HBox>
+
+    <TableView fx:id="tblResultados" VBox.vgrow="ALWAYS"
+               style="-fx-background-radius: 5; -fx-border-radius: 5; -fx-border-color: #dcdde1;">
+        <columnResizePolicy>
+            <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+        </columnResizePolicy>
+    </TableView>
+</VBox>

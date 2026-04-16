@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox spacing="15.0" style="-fx-padding: 20; -fx-background-color: white; -fx-min-width: 450;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="br.com.clinica.controller.ConsultaFormController">
+
+    <Label text="Agendar Consulta">
+        <font>
+            <Font name="Segoe UI Bold" size="18.0" />
+        </font>
+    </Label>
+
+    <GridPane hgap="10" vgap="10">
+        <Label text="Médico:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+        <ComboBox fx:id="cbMedico" promptText="Selecione o Médico..." prefWidth="250.0" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+        <Label text="Paciente:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+        <ComboBox fx:id="cbPaciente" promptText="Selecione o Paciente..." prefWidth="250.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+        <Label text="Data:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+        <DatePicker fx:id="dpData" promptText="DD/MM/AAAA" prefWidth="150.0" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+        <Label text="Hora (HH:MM):" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+        <TextField fx:id="txtHora" promptText="Ex: 14:30" prefWidth="150.0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+    </GridPane>
+
+    <HBox alignment="CENTER_RIGHT" spacing="10.0">
+        <Button onAction="#handleCancelar" text="Cancelar" style="-fx-cursor: hand;" />
+        <Button onAction="#handleSalvar" style="-fx-background-color: #007bff; -fx-text-fill: white; -fx-cursor: hand;" text="Salvar" />
+    </HBox>
+</VBox>

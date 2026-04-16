@@ -1,0 +1,26 @@
+# Maven
+target/
+*.jar
+
+# Maven Wrapper (opcional manter)
+!.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# NetBeans
+/nbproject/private/
+/build/
+/dist/
+
+# OS
+.DS_Store
